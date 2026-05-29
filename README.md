@@ -1,0 +1,10 @@
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=StefanKerberMW/MidSideProcessorMATLAB&project=MidSideProcessorMATLAB.prj)
+
+# MidSideProcessorMATLAB
+
+## Short description
+This example implements a simple audio effect. It is implemented into a MATLAB Project including tests and a GitHub CI integration to execute these tests in the cloud.
+
+## Project status
+Updated version for workshop "Research SW Develeopment with Simulink" at MATLAB Expo 2025.
+
